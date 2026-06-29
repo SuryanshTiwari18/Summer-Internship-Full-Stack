@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusCart — Premium E-Commerce Experience</title>
+    <meta name="description" content="Explore and shop premium products at NexusCart, featuring dynamic listings, detailed insights, and a seamless shopping cart.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Premium Header / Navbar -->
+    <header class="glass-nav">
+        <div class="nav-container">
+            <a href="#/" class="logo">
+                <i data-lucide="shopping-bag" class="logo-icon"></i>
+                <span class="logo-text">Nexus<span>Cart</span></span>
+            </a>
+            
+            <div class="nav-actions">
+                <nav class="nav-links">
+                    <a href="#/" class="nav-link active" id="nav-shop">
+                        <i data-lucide="store"></i>
+                        <span>Shop</span>
+                    </a>
+                    <a href="#/cart" class="nav-link" id="nav-cart">
+                        <div class="cart-icon-wrapper">
+                            <i data-lucide="shopping-cart"></i>
+                            <span class="cart-badge" id="global-cart-badge">0</span>
+                        </div>
+                        <span>Cart</span>
+                    </a>
+                </nav>
+                
+                <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Viewport for Client-Side Routing -->
+    <main id="app-view">
+        <!-- Content will be dynamically rendered by app.js -->
+        <div class="initial-loader">
+            <div class="spinner"></div>
+            <p>Initializing NexusCart...</p>
+        </div>
+    </main>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Application Script -->
+    <script src="app.js"></script>
+</body>
+</html>
